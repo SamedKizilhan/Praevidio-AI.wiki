@@ -1,1 +1,1 @@
-<img width="743" height="1043" alt="FlowDiagram" src="https://github.com/user-attachments/assets/44069cfc-c4db-450e-a0ab-41f3ff9ea1fb" />
+<img width="1174" height="2347" alt="architecture_flow" src="https://github.com/user-attachments/assets/e1d3602a-5176-47b2-ada7-ab028d51eae9" />
